@@ -1,0 +1,2 @@
+Raspberry Pi reference 2025-06-27
+Generated using pi-gen, https://github.com/RPi-Distro/pi-gen, ad749fad33c015167acaf776cbf33366e0953bfe, stage2a
